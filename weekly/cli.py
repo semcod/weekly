@@ -21,6 +21,15 @@ console = Console()
 @click.group()
 @click.version_option(version=__version__)
 def main() -> None:
+    try:
+        from .autoupdate import check_for_updates
+        check_for_updates("weekly")
+    except Exception:
+        try:
+            from weekly.autoupdate import check_for_updates
+            check_for_updates("weekly")
+        except Exception:
+            pass
     """Weekly - Analyze your Python project's quality and get suggestions for improvement."""
     pass
 

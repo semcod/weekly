@@ -100,3 +100,5 @@ Thumbs.db
 /.subactor/receipts/
 /.subactor/cache/
 /.subactor/snapshots/
+.koru/
+.planfile/

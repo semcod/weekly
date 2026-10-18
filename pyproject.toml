@@ -5,7 +5,7 @@ description = "A comprehensive Python project quality analyzer that automaticall
 authors = [
     "Tom Sapletta <tom@sapletta.com>"
 ]
-license = "Apache-2.0"
+license = {text = "Apache-2.0"}
 readme = "README.md"
 repository = "https://github.com/wronai/weekly"
 documentation = "https://weekly.readthedocs.io"
@@ -148,7 +148,7 @@ ignore = ["E501", "W503", "E203"]
 "tests/*" = ["S101"]
 
 [metadata]
-license = "Apache-2.0"
+license = {text = "Apache-2.0"}
 license_files = ["LICENSE", "NOTICE"]
 
 [tool.costs]
